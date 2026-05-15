@@ -1,0 +1,7 @@
+node_modules/
+math-engine/target/
+.env
+.DS_Store
+*.olean
+*.olean.lock
+/build/

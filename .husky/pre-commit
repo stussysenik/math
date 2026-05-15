@@ -1,0 +1,1 @@
+cargo test --manifest-path math-engine/Cargo.toml 2>&1
